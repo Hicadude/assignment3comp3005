@@ -1,0 +1,28 @@
+### This is a simple .rest file that serves to test my functionality.
+### this simply shows the students in my database
+GET http://localhost:6767/students
+Accept: application/json
+
+### this adds a new student according to the parameters below
+POST http://localhost:6767/students
+Content-Type: application/json
+
+{
+  "first_name": "Suraj",
+  "last_name": "Nair",
+  "email": "SurajNair@676767.com",
+  "enrollment_date": "2025-11-09"
+}
+
+
+### this changes the email of the student with the given id number
+PUT http://localhost:6767/students/11/email
+Content-Type: application/json
+
+{
+  "new_email": "charlie.updated@example.com"
+}
+
+
+### deletes a student.
+DELETE http://localhost:6767/students/11
